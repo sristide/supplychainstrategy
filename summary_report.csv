@@ -1,0 +1,5 @@
+Region,Demand,Fulfilled,Missed_Sales,Cost,Fulfillment_Rate
+Central,52200,44201,7999,112948.35,0.85
+North,49239,42962,6277,109153.02,0.87
+South,50551,44160,6391,112924.16,0.87
+West,48711,43615,5096,111052.53,0.9
